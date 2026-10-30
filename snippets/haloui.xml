@@ -44,6 +44,7 @@
 <!-- Apps -->
 <project path="packages/apps/Backgrounds" name="android_packages_apps_Backgrounds" remote="haloui" />
 <project path="packages/apps/GameSpace" name="android_packages_apps_GameSpace" remote="haloui" />
+<project path="packages/apps/Settings/haloExtras" name="android_packages_apps_haloExtras" remote="haloui" />
 <project path="packages/apps/Launcher3" name="android_packages_apps_Launcher3" remote="haloui" groups="pdk-fs,sysui-studio,pdk-cw-tvc" />
 <project path="packages/apps/LineageParts" name="android_packages_apps_LineageParts" remote="haloui" />
 <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="haloui" groups="pdk-fs,pdk-cw-tvc,sysui-studio" />
